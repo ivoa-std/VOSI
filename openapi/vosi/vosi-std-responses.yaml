@@ -47,3 +47,10 @@ too-large:
     text/plain:
       schema:
         type: string
+
+conflict:
+  description: the request conflicts with the current state of the resource
+  content:
+    text/plain:
+      schema:
+        type: string
